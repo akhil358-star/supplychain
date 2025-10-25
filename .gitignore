@@ -1,0 +1,41 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Eclipse / IntelliJ / VSCode
+*.iml
+*.ipr
+*.iws
+.idea/
+*.class
+*.log
+*.swp
+*.swo
+.DS_Store
+
+# Spring Boot
+spring.log
+*.jar
+*.war
+
+# H2 Database files (if any)
+*.mv.db
+*.trace.db
+
+# Environment files
+.env
+
+# OS-specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Postman
+.postman
